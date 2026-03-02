@@ -1,0 +1,15 @@
+easyocr
+pytesseract
+spacy
+networkx
+pandas
+numpy
+scikit-learn
+streamlit
+pdf2image
+opencv-python
+pillow
+haversine
+requests
+pytest
+python-dotenv

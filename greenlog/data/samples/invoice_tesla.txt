@@ -1,0 +1,9 @@
+INVOICE #INV-2026-001
+DATE: 2026-02-27
+SUPPLIER: Tesla Mining Corp
+ORIGIN: Shanghai Port, China
+DESTINATION: Berlin, Germany
+MATERIAL: Recycled Aluminum Grade-A
+QUANTITY: 50 Tons
+TRANSPORT: Sea Freight
+CERTIFICATION: ISO 14001 Sustainable Mining

@@ -1,0 +1,10 @@
+GLOBAL MINING SOLUTIONS
+INVOICE #GMS-2026-9002
+SUPPLIER: African Mineral Corp
+ORIGIN: Port of Durban, South Africa
+DESTINATION: Brussels, Belgium
+CARGO: Raw Cobalt Grade-S
+WEIGHT: 50,000 kg
+TRANSPORT: Sea Freight (Bulk Carrier)
+DATE: 2026-06-15
+CERTIFICATION: UN Green Minerals Standard

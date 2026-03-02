@@ -1,0 +1,8 @@
+SUPPLY AGREEMENT
+PARTIES: London Copper Recyclers vs GreenBuild SA
+DATE: 2026-01-20
+MATERIAL: Grade 1 Recycled Copper
+SOURCE: London, UK
+ANNUAL_VOLUME: 500 Tons
+ESG_SCORE_REQUIRED: Grade-A
+COMPLIANCE: 2026 Right to Repair Regulation Section 4.

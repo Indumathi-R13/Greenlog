@@ -1,0 +1,9 @@
+SHIPPING MANIFEST #MAN-99
+CARRIER: Global Logistics Ltd
+CONSIGNOR: Port of Rotterdam
+CONSIGNEE: Green Manufacturing SA
+PRODUCT: Recycled Cobalt
+WEIGHT: 12,000 kg
+VESSEL: Green Wave
+ROUTE: Rotterdam -> London
+TRANSPORT: Sea

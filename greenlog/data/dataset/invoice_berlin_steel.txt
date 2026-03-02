@@ -1,0 +1,10 @@
+RECHNUNG #INV-DE-827
+DATE: 2026-03-12
+SUPPLIER: Berlin Steel Foundry
+ORIGIN: Berlin, Germany
+DESTINATION: Munich, Germany
+MATERIAL: Recycled Steel Beam
+QUANTITY: 100 Units
+TRANSPORT: Rail Freight
+EMISSION_CERT: GreenSteel-2026-A
+NOTES: Part of sustainability circularity initiative.
